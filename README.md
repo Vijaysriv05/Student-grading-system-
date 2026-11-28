@@ -1,10 +1,26 @@
 # 🎓 Student Grading System
 
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-GitHub%20Pages-brightgreen?style=for-the-badge&logo=github)](https://vijaysriv05.github.io/Student-grading-system-/)
+
+> 🌐 **Live Web Application:** [https://vijaysriv05.github.io/Student-grading-system-/](https://vijaysriv05.github.io/Student-grading-system-/)
+
 An interactive, responsive Student Grading System web application that calculates total marks, percentage, and letter grade report based on student performance in 5 subjects.
 
 This repository contains both:
-1. **The Web Application (`index.html`, `style.css`, `app.js`)** — An interactive, modern, client-side web application ready to run directly in any browser and hostable on GitHub Pages.
+1. **The Web Application (`index.html`, `style.css`, `app.js`)** — An interactive, modern, client-side web application running live on GitHub Pages.
 2. **The Java Console Application (`StudentGradingSystem.java`)** — The original CLI implementation.
+
+---
+
+## 🚀 Live Demo
+
+You can try the web application directly in your browser without installing anything:
+
+👉 **[Launch Student Grading System Online](https://vijaysriv05.github.io/Student-grading-system-/)**
+
+```text
+URL: https://vijaysriv05.github.io/Student-grading-system-/
+```
 
 ---
 
@@ -30,9 +46,9 @@ This repository contains both:
 
 ---
 
-## 🚀 Live Demo / Web Page Setup
+## 💻 Local Setup & Running
 
-### Option 1: Open Locally
+### Option 1: Open Directly in Browser
 Simply double-click `index.html` in your file explorer, or open it in any web browser (Chrome, Edge, Firefox, Safari).
 
 ### Option 2: Run via Local HTTP Server (Python / Node / VS Code)
@@ -42,14 +58,6 @@ If you prefer running a local server:
 python -m http.server 8080
 # Then open http://localhost:8080 in your browser
 ```
-
-### Option 3: Enable GitHub Pages (Free Hosting)
-You can host this web application for free directly from this repository:
-1. Go to your repository on GitHub: `https://github.com/Vijaysriv05/Student-grading-system-`
-2. Click **Settings** > **Pages** (in the left sidebar).
-3. Under **Branch**, select `main` and root folder `/ (root)`.
-4. Click **Save**.
-5. Your live web app will be available at: `https://vijaysriv05.github.io/Student-grading-system-/`
 
 ---
 
